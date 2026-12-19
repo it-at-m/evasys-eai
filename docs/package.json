@@ -3,9 +3,8 @@
   "overrides": {
     "katex": "0.18.2",
     "minimatch": "11.0.10",
-    "re2js": "2.8.7",
     "vitepress": {
-      "vite": "6.4.5"
+      "vite": "6.4.6"
     }
   },
   "name": "evasys-eai-docs",
